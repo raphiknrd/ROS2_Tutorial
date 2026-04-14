@@ -72,7 +72,7 @@ def generate_launch_description():
     )
 
     gz_spawn_entity = Node(
-        package='ros_gz_sim',
+        package='ros_ign_gazebo',
         executable='create',
         output='screen',
         arguments=['-topic', 'robot_description', '-name', 'kr2', '-allow_renaming', 'true'],
@@ -138,10 +138,10 @@ def generate_launch_description():
         # Launch gazebo environment
         IncludeLaunchDescription(
             PythonLaunchDescriptionSource(
-                [PathJoinSubstitution([FindPackageShare('ros_gz_sim'),
+                [PathJoinSubstitution([FindPackageShare('ros_ign_gazebo'),
                                        'launch',
-                                       'gz_sim.launch.py'])]),
-            launch_arguments=[('gz_args', [' -r -v 1 empty.sdf'])]),
+                                       'ign_gazebo.launch.py'])]),
+            launch_arguments=[('ign_args', [' -r -v 4 empty.sdf'])]),
         RegisterEventHandler(
             event_handler=launch.event_handlers.OnProcessStart(
                 target_action=gz_spawn_entity,
