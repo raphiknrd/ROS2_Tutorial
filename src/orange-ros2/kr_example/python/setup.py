@@ -27,6 +27,8 @@ setup(
             'self_motion = kr_example_python.self_motion:main',
             'move_linear_by_button = kr_example_python.move_linear_by_button:main',
             'vier_gewinnt = kr_example_python.vier_gewinnt:main',
+            'control_by_controller = kr_example_python.control_by_controller:main',
+            'first_move = kr_example_python.first_move:main',
         ],
     },
 )

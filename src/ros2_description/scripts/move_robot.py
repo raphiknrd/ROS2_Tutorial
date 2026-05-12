@@ -79,9 +79,7 @@ def main(args=None):
     rclpy.init(args=args)
     node = RobotControlNode()
     
-    # BEISPIEL: Fahre zu X=0.3, Y=0.0, Z=0.4
-    # Kopf schaut nach unten (Pitch 90 Grad)
-    node.send_goal(0.3, 0.0, 0.4, 0.0, 90.0, 0.0)
+    node.send_goal(-0.2, 0.6, 1.1, 90.0, 0.0, 180.0)
     
     rclpy.spin(node)
     rclpy.shutdown()

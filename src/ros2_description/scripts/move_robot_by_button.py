@@ -16,12 +16,10 @@ class RobotControlNode(Node):
         self._action_client = ActionClient(self, MoveGroup, 'move_action')
         
         # --- KONFIGURATION DER POSITIONEN IN MM UND GRAD ---
-        # Format: (X_mm, Y_mm, Z_mm, Roll, Pitch, Yaw)
         self.positions = {
             '1': (-200, 0, 1400, 0.0, -90.0, 0.0),
             '2': (-800, 600, 350, 90.0, 90.0, 180.0),
-            '3': (800, 600, 150, 0.0, 180.0, 0.0),
-            '4': (600, -400, 800, 0.0, 180.0, 0.0),
+            '3': (600, -400, 800, 0.0, 180.0, 0.0),
         }
         
         self.get_logger().info('Robot Control Node (Millimeter-Modus) gestartet.')

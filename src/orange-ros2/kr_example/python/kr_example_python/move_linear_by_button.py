@@ -28,7 +28,7 @@ class FollowLinearPublisher(Node):
         self.gripper_index = 7  # Preset7
 
 
-    def move_to_position(self, pos, rot, tvalue=200.0, bvalue=2000.0):
+    def move_to_position(self, pos, rot, tvalue=300.0, bvalue=2000.0):
         """
         Fährt den Roboter zu einer gegebenen Position und Orientierung.
 
@@ -147,7 +147,6 @@ def main(args=None):
         '2': {'pos': [512.9, 577.5, 150.0], 'rot': [-180.0, 0.0, -90.0]},
         '4': {'pos': [824.0, -292.0, 416.0], 'rot': [180.0, 0.0, 0.0]},
         '5': {'pos': [824.0, -292.0, 328.0], 'rot': [180.0, 0.0, 0.0]},
-        # Hier kannst du weitere Tasten und Positionen hinzufügen
     }
     joint_config_2 = [243., -60., 158., 76., -155., -47., 125.]
     
