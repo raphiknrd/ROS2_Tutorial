@@ -1,0 +1,16 @@
+publish_period: 0.01
+command_out_type: trajectory_msgs/JointTrajectory
+
+planning_group_name: kr2_arm
+ee_frame_name: linkJ6
+robot_link_command_frame: linkJ6
+
+scale:
+  linear: 0.4
+  rotational: 0.8
+
+incoming_command_timeout: 0.1
+num_frames_to_publish: 1
+check_collisions: false
+collision_check_rate: 10.0
+collision_distance_safety_threshold: 0.005

@@ -9,3 +9,9 @@ __pycache__/
 
 # OS specific
 .DS_Store
+
+# VS Code Verzeichnisse und Datenbanken
+.vscode/
+*.vc.db
+*.vc.db-shm
+*.vc.db-wal
